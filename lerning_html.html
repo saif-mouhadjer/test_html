@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <!-- إعدادات الصفحة الأساسية -->
+  <meta charset="UTF-8" />
+  <!-- عنوان الصفحة الذي يظهر في التبويب -->
+  <title>Saif</title>
+</head>
+
+<body>
+
+  <!-- ========================= -->
+  <!-- 1) العناوين والنصوص الأساسية -->
+  <!-- ========================= -->
+
+  <h1>الحصة 1</h1>
+  <h6>عنوان 6</h6>
+  <b>HTML</b>
+
+  <!-- <br> لقفز سطر (يفضل عدم الإكثار منه واستبداله بـ CSS لاحقاً) -->
+  <br><br><br><br>
+
+  <b>قفز</b>
+  <br>
+
+  <!-- ========================= -->
+  <!-- 2) span و inline styles -->
+  <!-- ========================= -->
+
+  <!-- span عنصر inline (يأخذ حجم محتواه فقط) -->
+  <span style="background-color: red;">اسمي</span>
+  <span>سيف</span>
+
+  <!-- hr خط أفقي للفصل بين الأقسام -->
+  <hr>
+
+  <!-- ========================= -->
+  <!-- 3) الفقرات (Paragraph) -->
+  <!-- ========================= -->
+
+  <p>عمري</p>
+  <p style="background-color: red;">24</p>
+
+  <hr>
+
+  <!-- ========================= -->
+  <!-- 4) تنسيقات النصوص (Formatting) -->
+  <!-- ========================= -->
+  <p>
+    <!-- strong: غامق  -->
+    <strong>نص قوي (غامق)</strong> -
+    <!-- em: مائل -->
+    <em>نص مائل</em> -
+    <!-- mark: تمييز/تظليل -->
+    <mark>نص مميز</mark> -
+    <!-- small: نص أصغر -->
+    <small>نص صغير</small>
+  </p>
+
+  <!-- أمثلة  -->
+
+  <p>دورة <mark>برمجة المواقع</mark> لعام 2</p>
+
+  <p>
+    دورة <mark>برمجة المواقع</mark>
+    لعام <mark><strong>2025</strong></mark>
+  </p>
+
+  <!-- ========================= -->
+  <!-- 5) الروابط (Links) -->
+  <!-- ========================= -->
+
+  <!-- لفتح الرابط في نفس التبويبة  -->
+  <a href="https://www.youtube.com/" >
+    saif
+  </a>
+
+  <!-- target="_blank" لفتح الرابط في تبويب جديد -->
+  <a href="https://www.youtube.com/" target="_blank">
+    saif
+  </a>
+
+  <br><br><br><br>
+
+  <!-- ========================= -->
+  <!-- 6) الصور والفيديو -->
+  <!-- ========================= -->
+
+  <!--alt مهم لحالة عدم تحميل الصورة -->
+  <img
+    src="./../s.png"
+    alt="صورة تجريبية"
+    width="100"
+  />
+
+  <br><br>
+
+  <!-- video: فيديو - controls لإظهار أزرار التشغيل -->
+  <video
+    src="coute.mp4"
+    controls
+    width="400">
+  </video>
+
+  <hr>
+
+  <!-- ========================= -->
+  <!-- 7) القوائم -->
+  <!-- ========================= -->
+
+  <!-- قائمة غير مرتبة (نقاط) -->
+  <h3>قائمة غير مرتبة</h3>
+  <ul>
+    <li>HTML</li>
+    <li>CSS</li>
+    <li>JavaScript</li>
+  </ul>
+
+  <!-- قائمة مرتبة (أرقام) -->
+  <div>
+    <h3>قائمة مرتبة</h3>
+    <ol>
+      <li>تصميم الهيكل بـ HTML</li>
+      <li>تنسيق الموقع بـ CSS</li>
+      <li>إضافة التفاعل بـ JavaScript</li>
+    </ol>
+  </div>
+
+  <hr>
+
+  <!-- ========================= -->
+  <!-- 8) الجداول (Tables) -->
+  <!-- ========================= -->
+
+  <!-- جدول بسيط -->
+  <!-- border لتحديد حواف الجدول -->
+  <table border="3">
+    <tr>
+      <th>1</th>
+      <th>2</th>
+    </tr>
+    <tr>
+      <td>a</td>
+      <td>b</td>
+    </tr>
+  </table>
+
+  <br><br><br>
+
+  <!-- جدول منظم باستخدام thead/tbody/tfoot -->
+  <table border="1">
+    <thead>
+      <tr>
+        <th>1</th>
+        <th>2</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr>
+        <td>a</td>
+        <td>b</td>
+      </tr>
+    </tbody>
+
+    <tfoot>
+      <tr>
+        <td>x</td>
+        <td>y</td>
+      </tr>
+    </tfoot>
+  </table>
+
+  <br><br><br>
+
+  <!-- rowspan/colspan لدمج الخلايا -->
+  <table border="1">
+    <tr>
+      <td>1</td>
+      <td rowspan="2">b</td>
+    </tr>
+    <tr>
+      <td>a</td>
+    </tr>
+    <tr>
+      <td colspan="2">x</td>
+    </tr>
+  </table>
+
+  <hr>
+
+  <!-- ========================= -->
+  <!-- 9) النماذج (Forms) -->
+  <!-- ========================= -->
+
+  <form>
+    <label >الاسم</label>
+    <input type="text" required placeholder="الاسم" />
+    <br><br>
+
+    <label >كلمة السر</label>
+    <input
+      type="password"
+      minlength="6"
+      maxlength="20"
+      required
+      placeholder="••••••"
+    />
+    <br><br>
+
+    <label>الصورة الشخصية</label>
+    <input type="file" required />
+    <br><br>
+
+    <label>العمر:</label>
+    <input type="number" min="10" max="80" />
+    <br><br>
+
+    <label>التاريخ:</label>
+    <input type="date" />
+    <br><br>
+
+    <label>ملاحظات:</label>
+    <textarea  cols="20" rows="6"> فقرة </textarea>
+    <br><br>
+
+    <!-- زر الإرسال -->
+    <button type="submit">ارسل</button>
+  </form>
+
+  <hr>
+
+  <!-- ========================= -->
+  <!-- 10) زر + رابط -->
+  <!-- ========================= -->
+
+    <a href="https://www.youtube.com/" target="_blank">
+        <button>
+            انقر هنا 
+        </button>
+    </a>
+</body>
+</html>
